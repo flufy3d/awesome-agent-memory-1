@@ -65,6 +65,7 @@ Contributions welcome. Please keep entries factual and free of marketing languag
 - [Memary](https://github.com/kingjulio8238/Memary) - Long-term memory framework for autonomous agents that builds a Neo4j/FalkorDB knowledge graph and tracks entities by breadth and recency.
 - [MemEngine](https://github.com/nuster1128/MemEngine) - Library unifying many published LLM-agent memory models under a common, modular, pluggable interface (RUC and Huawei Noah's Ark).
 - [MemHelix](https://github.com/nazeeh111/MemHelix) - MIT inspectable local memory service that migrates evidence across learned revisions while preserving user corrections and deletions.
+- [MemKernel](https://github.com/flufy3d/MemKernel) - MIT-licensed fixed-byte (128 KB default) memory kernel for LLM agents with a native C++ core, C11 ABI, and llama.cpp embed/rerank.
 - [Memobase](https://github.com/memodb-io/memobase) - User-profile-based long-term memory backend for LLM applications; maintains structured, evolving user profiles and event timelines across sessions.
 - [Memori](https://github.com/MemoriLabs/Memori) - Apache-2.0 agent-memory engine that stores memory in standard SQL databases (SQLite, PostgreSQL, MySQL), with an optional managed cloud.
 - [MemoryOS](https://github.com/BAI-LAB/MemoryOS) - OS-inspired hierarchical memory framework with short-, mid-, and long-term storage plus updating, retrieval, and generation modules.
